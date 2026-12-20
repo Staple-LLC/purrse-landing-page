@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rolldownOptions: {
-      input: { home: "index.html", privacy: "privacy/index.html" },
+      input: { home: "index.html", privacy: "privacy/index.html", terms: "terms/index.html" },
     },
   },
 });

@@ -203,6 +203,7 @@ function Footer() {
     <footer>
       <a href="#">↑ Back to top</a>
       <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
       <a href={storeUrl}>Purrse on the App Store ↗</a>
     </footer>
   );

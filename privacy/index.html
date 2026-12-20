@@ -65,6 +65,40 @@
       </section>
 
       <section>
+        <h2>Signing in with Google or Apple</h2>
+        <p>
+          If you choose Google Sign-In or Sign in with Apple, Supabase Auth
+          receives an identity token and basic account information from your
+          chosen provider, such as your email address, provider account
+          identifier and, when supplied, profile name or picture. Apple may
+          provide a private relay email instead of your actual address.
+        </p>
+        <p>
+          We use this information to verify your identity, create or locate
+          your Purrse account, maintain your session and provide account
+          support. We do not request access to your Gmail, Google Drive,
+          calendar, contacts or Apple files. Your sign-in provider processes
+          information under its own privacy policy.
+        </p>
+        <p>
+          Supabase stores provider identity information with your account.
+          Our hosting and authentication providers process the information
+          needed to deliver and secure Purrse. We do not sell Google user data,
+          use it for advertising or share it for unrelated purposes. We use
+          encrypted connections in production, restrict access to account
+          records and protect native session storage with device encryption.
+          Account data is subject to the retention and deletion rules below.
+        </p>
+        <p>
+          Our handling of information received from Google APIs follows the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+          including its Limited Use requirements. You can revoke Purrse's
+          access through your Google or Apple account settings. To remove
+          your Purrse records, use account deletion in the app.
+        </p>
+      </section>
+
+      <section>
         <h2>Reminders and your device</h2>
         <p>
           If you enable daily reminders, we store a push notification token and
@@ -94,7 +128,7 @@
       <section>
         <h2>Who receives your information</h2>
         <p>
-          We use Supabase for sign-in, hosting providers to store and deliver
+          We use Supabase for sign-in, Resend for authentication emails, hosting providers to store and deliver
           your records, and Expo, Apple and Google for notification delivery. We
           require service providers handling personal information to protect it
           to the same standard described in this policy. We may also disclose
@@ -113,6 +147,13 @@
           your financial history and progress. You can edit or delete individual
           expenses in the app. Signing out or uninstalling Purrse does not
           delete your account or the records on our servers.
+        </p>
+        <p>
+          To permanently delete your account, tap your cat’s avatar on Home to
+          open
+          <strong>Profile</strong>. Choose <strong>Delete account</strong>, then
+          <strong>Delete permanently</strong>. This removes your sign-in, money
+          records, pet progress and rewards. This action cannot be undone.
         </p>
         <p>
           When we delete an account, we remove the sign-in account and
@@ -146,7 +187,7 @@
       </section>
     </main>
     <footer>
-      <a href="/">← Back to Purrse</a><a href="#">Back to top ↑</a>
+      <a href="/">← Back to Purrse</a><a href="/terms/">Terms of Service</a><a href="#">Back to top ↑</a>
     </footer>
   </body>
 </html>
