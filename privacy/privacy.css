@@ -1,0 +1,48 @@
+main {
+  width: min(88%, 760px);
+  margin: clamp(24px, 5vw, 70px) auto 72px;
+}
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.intro img {
+  width: 26%;
+  max-width: 170px;
+}
+main h1 {
+  font-size: clamp(38px, 10vw, 80px);
+}
+.intro p {
+  margin: 12px 0 0;
+  font-size: clamp(14px, 3vw, 17px);
+}
+section {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid #dfd5c8;
+}
+main h2 {
+  font-size: clamp(28px, 5vw, 38px);
+  line-height: 1.25;
+}
+main p {
+  font-size: clamp(17px, 2vw, 19px);
+  line-height: 1.65;
+  color: #444861;
+}
+main strong {
+  display: inline;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: normal;
+}
+main a {
+  color: #ad3025;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
