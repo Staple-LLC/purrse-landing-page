@@ -28,6 +28,9 @@ main h2 {
   font-size: clamp(28px, 5vw, 38px);
   line-height: 1.25;
 }
+main p + p, main h2 + p {
+  margin-top: 0.9em;
+}
 main p {
   font-size: clamp(17px, 2vw, 19px);
   line-height: 1.65;

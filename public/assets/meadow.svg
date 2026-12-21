@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 328" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="peach" x2="0" y2="1">
+   <stop stop-color="#ffd19b"/><stop offset="1" stop-color="#ffbd83"/>
+  </linearGradient>
+  <linearGradient id="front" x2=".8" y2=".4">
+   <stop stop-color="#ffb479"/><stop offset=".48" stop-color="#ffdba2"/><stop offset="1" stop-color="#ffbd79"/>
+  </linearGradient>
+  <path id="grass" d="M0 1Q-23-16-21-21Q-15-24-3-9Q-5-32 0-34Q6-32 4-8Q15-26 19-21Q20-16 5 1Z"/>
+  <g id="flower">
+   <path fill="#fffbdf" d="M0-6C-9-24 11-25 6-6C22-18 25-1 8 1C27 5 16 22 5 7C9 28-10 23-5 6C-20 22-29 4-8 1C-29-4-17-19 0-6Z"/>
+   <circle r="5.4" fill="#ff9d3d"/>
+  </g>
+  <g id="leaves">
+   <path d="M0 7Q-14-85-63-92C-79-50-41-8 0 7M-3-8Q-35-136 24-153C60-105 20-50-3-8M-1-6Q23-92 73-86C79-27 31-15-1-6"/>
+   <path d="M-5 1Q-5-63 14-121M-2 3L-49-70M0-4Q23-38 58-70" fill="none" stroke="#ffe2a5" stroke-width="4" stroke-linecap="round" opacity=".58"/>
+  </g>
+ </defs>
+ <!-- Distant peach hills -->
+ <path fill="#ffe0ad" d="M0 95C195 105 300 300 650 209S966 117 1172 112Q1350 114 1440 47V328H0Z"/>
+ <path fill="url(#peach)" d="M0 169C264 115 568 294 871 165C1109 63 1225 167 1440 98V328H0Z"/>
+ <path fill="#ffb782" d="M1350 130Q1361 86 1390 101Q1394 64 1424 76Q1426 40 1440 31V210L1295 207Q1276 130 1350 130ZM0 65Q39 68 39 115Q72 87 89 138Q138 132 134 215H0Z"/>
+ <path fill="url(#front)" d="M0 164C192 248 427 242 672 190S1100 107 1440 188V328H0Z"/>
+ <g fill="#fe9969">
+   <use href="#leaves" transform="translate(1376 244) rotate(25) scale(1.12)"/>
+   <use href="#leaves" transform="translate(52 237) rotate(-32) scale(.93)"/>
+ </g>
+ <path fill="#ff9162" d="M0 191Q29 180 51 225Q83 185 117 226Q164 202 174 252Q237 247 248 307H0ZM1440 167Q1416 164 1402 200Q1365 190 1354 227Q1323 198 1290 237Q1230 208 1208 282H1440Z"/>
+ <g fill="#f78956" opacity=".6">
+   <use href="#grass" transform="translate(213 233) scale(.5)"/>
+   <use href="#grass" transform="translate(673 230) scale(.55)"/>
+   <use href="#grass" transform="translate(1183 197) scale(.43)"/>
+   <use href="#grass" transform="translate(1315 179) scale(.7)"/>
+ </g>
+ <g fill="#fff1c6">
+   <use href="#grass" transform="translate(288 264) scale(.53)"/>
+   <use href="#grass" transform="translate(795 189) scale(.39)"/>
+   <use href="#grass" transform="translate(1237 219) scale(.65)"/>
+   <use href="#grass" transform="translate(1432 244) scale(.95)"/>
+   <use href="#grass" transform="translate(31 251) scale(.83)"/>
+   <path d="M433 244q16-5 35 0q-20 4-35 0m78 14q8-5 17 0q-10 3-17 0m198-57q19-5 28 0q-14 3-28 0m450 14q22-6 39 0q-16 4-39 0m-103 17q7-5 14 0q-8 4-14 0"/>
+ </g>
+ <use href="#flower" transform="translate(95 211) rotate(-18) scale(.87)"/>
+ <use href="#flower" transform="translate(149 237) rotate(11) scale(.49)"/>
+ <use href="#flower" transform="translate(1316 235) rotate(-10) scale(.55)"/>
+ <use href="#flower" transform="translate(1377 197) rotate(23) scale(.92)"/>
+ <use href="#flower" transform="translate(587 246) rotate(13) scale(.42)"/>
+ <use href="#flower" transform="translate(1250 180) rotate(23) scale(.41)"/>
+ <path fill="#fffdf8" d="M0 249C235 246 256 329 684 267S1218 299 1440 236V328H0Z"/>
+</svg>
