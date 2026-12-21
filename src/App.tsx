@@ -250,6 +250,50 @@ export default function App() {
         <Hero open={open} tour={() => setPanel("tour")} />
         <Features />
         <MeetKaya lesson={() => setPanel("lesson")} />
+        <section id="tools" className="wrap money-tools">
+          <h2>
+            Free money tools <em>in RM</em>
+          </h2>
+          <p>
+            Plan your month, check today’s spending or work out how much to
+            save. No sign-up needed.
+          </p>
+          <nav aria-label="Money tools">
+            <a href="/monthly-budget-planner/">
+              <img
+                loading="lazy"
+                width="60"
+                height="60"
+                src="/assets/icon-pie.webp"
+                alt=""
+              />
+              Monthly budget planner
+              <Arrow />
+            </a>
+            <a href="/daily-expense-tracker/">
+              <img
+                loading="lazy"
+                width="60"
+                height="60"
+                src="/assets/icon-receipt.webp"
+                alt=""
+              />
+              Daily expense tracker
+              <Arrow />
+            </a>
+            <a href="/savings-goal-calculator/">
+              <img
+                loading="lazy"
+                width="60"
+                height="60"
+                src="/assets/icon-piggy.webp"
+                alt=""
+              />
+              Savings goal calculator
+              <Arrow />
+            </a>
+          </nav>
+        </section>
         <FAQ />
         <section className="end">
           <img

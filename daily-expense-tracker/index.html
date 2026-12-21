@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-MY">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily expense tracker in RM | Purrse Malaysia</title>
+    <meta
+      name="description"
+      content="Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit."
+    />
+    <link
+      rel="canonical"
+      href="https://www.getpurrse.com/daily-expense-tracker/"
+    />
+    <link rel="icon" href="/assets/face.webp" />
+    <link rel="stylesheet" href="/src/tools.css" />
+    <meta property="og:site_name" content="Purrse" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Daily expense tracker in RM | Purrse Malaysia"
+    />
+    <meta
+      property="og:description"
+      content="Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit."
+    />
+    <meta
+      property="og:url"
+      content="https://www.getpurrse.com/daily-expense-tracker/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.getpurrse.com/assets/purrse-share.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Daily expense tracker in RM | Purrse Malaysia",
+        "url": "https://www.getpurrse.com/daily-expense-tracker/",
+        "description": "Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit.",
+        "inLanguage": "en-MY",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Purrse",
+          "url": "https://www.getpurrse.com/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <nav class="wrap tool-nav">
+      <a class="brand" href="/"
+        ><img src="/assets/paw.svg" width="35" height="35" alt="" />Purrse</a
+      ><a href="/#tools">All money tools</a>
+    </nav>
+    <main class="tool-page">
+      <div class="tool-grid">
+        <div>
+          <img
+            src="/assets/icon-receipt.webp"
+            width="100"
+            height="100"
+            alt=""
+          />
+          <h1>Daily expense tracker <em>in RM</em></h1>
+          <p>
+            Track today’s spending in RM without connecting a bank. Add up
+            meals, transport, shopping and other expenses against a daily limit.
+          </p>
+        </div>
+        <form
+          data-calculator="spend"
+          aria-label="Daily expense tracker"
+          autocomplete="off"
+        >
+          <p>
+            Try the example or enter your own amounts in RM. Figures stay in
+            this browser.
+          </p>
+          <label
+            >Daily limit<input inputmode="decimal" name="amount0" value="60"
+          /></label>
+          <label
+            >Food and drinks<input
+              inputmode="decimal"
+              name="amount1"
+              value="18.5"
+          /></label>
+          <label
+            >Transport<input inputmode="decimal" name="amount2" value="8"
+          /></label>
+          <label
+            >Shopping<input inputmode="decimal" name="amount3" value="15"
+          /></label>
+          <label
+            >Other expenses<input inputmode="decimal" name="amount4" value="0"
+          /></label>
+          <output aria-live="polite"
+            >RM 41.50 spent · RM 18.50 left today</output
+          >
+          <button type="reset">Reset example</button>
+          <noscript>Enable JavaScript to recalculate the example.</noscript>
+        </form>
+      </div>
+      <article>
+        <h2>How to track cash, card and e-wallet expenses</h2>
+        <p>
+          Record each purchase once in the category that describes it. For
+          example, if you top up an e-wallet by RM 50 and use RM 12 for lunch,
+          enter RM 12 under food. Counting the top-up as spending too would
+          inflate your total.
+        </p>
+        <h2>What did I spend today?</h2>
+        <p>
+          A RM 6 breakfast, RM 12.50 lunch, RM 8 train fare and RM 15 shopping
+          trip come to RM 41.50. With a RM 60 limit, RM 18.50 remains. Add a RM
+          20 dinner by changing food and drinks to RM 38.50. That takes you RM
+          1.50 over.
+        </p>
+        <h2>How do I keep a spending history?</h2>
+        <p>
+          This calculator is a one-day snapshot. In Purrse on iPhone, enter each
+          amount, pick a category and save it. Review spending by month in
+          Budget. On days you buy nothing, a no-spend check-in still feeds Kaya.
+        </p>
+        <a class="pill" href="/">Explore Purrse for iPhone →</a>
+        <h2>More free money tools</h2>
+        <nav class="tool-nav">
+          <a href="/monthly-budget-planner/">Monthly budget planner</a>
+          <a href="/savings-goal-calculator/">Savings goal calculator</a>
+        </nav>
+      </article>
+    </main>
+    <footer>
+      <a href="/">Purrse</a><a href="/privacy/">Privacy Policy</a
+      ><a href="/terms/">Terms of Service</a>
+    </footer>
+    <script type="module" src="/src/tools.ts"></script>
+  </body>
+</html>

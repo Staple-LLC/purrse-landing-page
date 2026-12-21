@@ -1,0 +1,118 @@
+@import "./style.css";
+.tool-page {
+  max-width: 1050px;
+  margin: 2rem auto 5rem;
+  width: var(--width);
+}
+.tool-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.tool-page h1 {
+  font-size: clamp(40px, 5vw, 70px);
+  text-wrap: balance;
+}
+.tool-page h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  margin: 1.6em 0 0.42em;
+}
+.tool-page p {
+  color: var(--text);
+  max-width: 65ch;
+  line-height: 1.65;
+}
+.tool-grid p {
+  margin-top: 1em;
+}
+.tool-grid img {
+  display: block;
+  object-fit: contain;
+  margin: 0 0 1em;
+}
+.tool-page form {
+  background: #fff2df;
+  padding: clamp(16px, 3vw, 32px);
+  border-radius: 28px;
+  display: grid;
+  gap: 12px;
+}
+.tool-page label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+}
+.tool-page input {
+  border: 1px solid #d9cfc0;
+  background: white;
+  border-radius: 12px;
+  text-align: right;
+  font: inherit;
+  width: 43%;
+  min-width: 0;
+  padding: 10px;
+  color: var(--ink);
+}
+.tool-page input[aria-invalid="true"] {
+  border-color: #bd362a;
+}
+.tool-page output {
+  background: var(--ink);
+  color: white;
+  border-radius: 16px;
+  padding: 16px;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.tool-page button {
+  min-height: 44px;
+  text-decoration: underline;
+}
+.tool-page article {
+  max-width: 700px;
+  margin: auto;
+}
+.tool-page a:not(.pill),
+.tool-nav a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+.tool-page .pill {
+  display: inline-flex;
+  background: var(--ink);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 40px;
+  margin-top: 20px;
+}
+.tool-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 24px;
+}
+@media (max-width: 760px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .tool-grid img {
+    width: 78px;
+    height: 70px;
+  }
+  .tool-page {
+    margin-top: 1rem;
+  }
+  .tool-page label {
+    font-size: 16px;
+  }
+  .tool-nav {
+    font-size: 15px;
+  }
+}

@@ -25,6 +25,9 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         home: "index.html",
+        budget: "monthly-budget-planner/index.html",
+        spend: "daily-expense-tracker/index.html",
+        save: "savings-goal-calculator/index.html",
         privacy: "privacy/index.html",
         terms: "terms/index.html",
       },

@@ -201,8 +201,8 @@ export function Hero({ open, tour }: { open: () => void; tour: () => void }) {
             </em>
           </h1>
           <p>
-            Track spending and plan your budget. Every expense you log feeds
-            Kaya, your virtual cat.
+            Track expenses and plan your monthly budget in RM. Each day you log
+            spending, you feed Kaya, your virtual cat.
           </p>
           <div className="actions">
             <BetaButton open={open} />
