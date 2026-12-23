@@ -1323,3 +1323,29 @@ dialog :focus-visible {
     height: 44px;
   }
 }
+
+.launch-film {
+  width: min(90vw, 480px, calc((92dvh - 54px) * 9 / 16));
+  border-radius: 22px;
+  background: var(--ink);
+}
+.launch-film video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #fff9f0;
+}
+.film-tour {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 54px;
+  width: 100%;
+  color: var(--paper);
+  font-size: 16px;
+  font-weight: 650;
+}
+.film-tour:hover {
+  color: #ff988e;
+}

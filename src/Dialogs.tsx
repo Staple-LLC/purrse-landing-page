@@ -62,7 +62,7 @@ function Invitation() {
   );
   return (
     <>
-      <img src="/assets/wave.webp" alt="" width="118" height="134" />
+      <img src="/assets/poses/wave.webp" alt="" width="118" height="134" />
       <h2>Try Purrse on iPhone</h2>
       <p>
         Purrse is in beta. Email us from the address you’d like to use for your
@@ -94,7 +94,7 @@ function AppScreenshot({ name, alt }: { name: string; alt: string }) {
   return (
     <svg viewBox="0 0 1320 2868" role="img" aria-label={alt}>
       <image
-        href={"/assets/tour-" + name + ".webp"}
+        href={"/assets/poses/tour-" + name + ".webp"}
         width="1320"
         height="2868"
       />
@@ -170,6 +170,7 @@ export default function Dialogs({
   panel: Panel;
   onClose: () => void;
 }) {
+  const [screenshots, setScreenshots] = useState(false);
   if (panel === "beta")
     return (
       <Dialog
@@ -178,6 +179,32 @@ export default function Dialogs({
         onClose={onClose}
       >
         <Invitation />
+      </Dialog>
+    );
+  if (panel === "tour" && !screenshots)
+    return (
+      <Dialog
+        label="Purrse in 30 seconds"
+        variant="launch-film"
+        onClose={onClose}
+      >
+        <video
+          aria-label="Purrse launch video"
+          aria-describedby="film-description"
+          src="/assets/video/purrse-launch.mp4"
+          poster="/assets/video/kaya.jpg"
+          controls
+          playsInline
+          autoPlay
+        />
+        <p id="film-description" className="visually-hidden">
+          Music and sound effects. Kaya jumps as a user logs RM 12.50 for food,
+          earns coins and buys a cat tree. Explore five maps, watch savings grow
+          and earn badges. Purrse. Make money a habit.
+        </p>
+        <button className="film-tour" onClick={() => setScreenshots(true)}>
+          Explore screenshots <Arrow />
+        </button>
       </Dialog>
     );
   return (

@@ -163,13 +163,13 @@ function MeetKaya({ lesson }: { lesson: () => void }) {
                 : "Kaya in her sunlit room with a cat tree and a bed"
             }
             loading="lazy"
-            src="/assets/tour-room.webp"
+            src="/assets/poses/tour-room.webp"
             className={night ? "night" : "day"}
           />
         </div>
         <img
           className="visitor"
-          src={night ? "/assets/sleep.webp" : "/assets/leap.webp"}
+          src={night ? "/assets/sleep.webp" : "/assets/poses/leap.webp"}
           loading="lazy"
           alt=""
         />
@@ -218,7 +218,7 @@ function FAQ() {
           You can always <a href={"mailto:" + contact}>email us</a>.
         </p>
         <img
-          src="/assets/teach-point.webp"
+          src="/assets/poses/teach-point.webp"
           loading="lazy"
           alt=""
           width="178"
@@ -297,7 +297,7 @@ export default function App() {
         <FAQ />
         <section className="end">
           <img
-            src="/assets/peek.webp"
+            src="/assets/poses/peek.webp"
             alt=""
             loading="lazy"
             width="180"

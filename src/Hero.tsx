@@ -226,7 +226,7 @@ export function Hero({ open, tour }: { open: () => void; tour: () => void }) {
                   d="M12.5 10.5q0-1 1-.5l9 5.3q1 .7 0 1.4l-9 5.3q-1 .5-1-.5Z"
                 />
               </svg>
-              See how it works
+              Watch the video · 30s
             </button>
           </div>
         </div>
