@@ -111,6 +111,7 @@ export function Header({ open }: { open: () => void }) {
       >
         <a href="#features">Features</a>
         <a href="#kaya">Meet Kaya</a>
+        <a href="#tools">Free tools</a>
         <a href="#faq">FAQ</a>
       </nav>
     </header>
@@ -201,8 +202,8 @@ export function Hero({ open, tour }: { open: () => void; tour: () => void }) {
             </em>
           </h1>
           <p>
-            Track expenses and plan your monthly budget in RM. Each day you log
-            spending, you feed Kaya, your virtual cat.
+            Track expenses and budget around payday. Log a purchase or a
+            no-spend day to feed Kaya, your virtual cat.
           </p>
           <div className="actions">
             <BetaButton open={open} />

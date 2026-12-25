@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en-MY">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Savings goal calculator in RM | Purrse Malaysia</title>
+    <title>Free Savings Goal Calculator | Monthly Savings Plan | Purrse</title>
     <meta
       name="description"
-      content="Calculate how much to save each month in Malaysian ringgit. Enter your target, current savings and months remaining to make a simple savings plan."
+      content="Enter a target, your current savings and a deadline to see how much to save each month. Try a different timeline or currency without signing up."
     />
     <link
       rel="canonical"
@@ -18,11 +18,11 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Savings goal calculator in RM | Purrse Malaysia"
+      content="Free Savings Goal Calculator | Monthly Savings Plan | Purrse"
     />
     <meta
       property="og:description"
-      content="Calculate how much to save each month in Malaysian ringgit. Enter your target, current savings and months remaining to make a simple savings plan."
+      content="Enter a target, your current savings and a deadline to see how much to save each month. Try a different timeline or currency without signing up."
     />
     <meta
       property="og:url"
@@ -37,10 +37,10 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Savings goal calculator in RM | Purrse Malaysia",
+        "name": "Free Savings Goal Calculator | Monthly Savings Plan | Purrse",
         "url": "https://www.getpurrse.com/savings-goal-calculator/",
-        "description": "Calculate how much to save each month in Malaysian ringgit. Enter your target, current savings and months remaining to make a simple savings plan.",
-        "inLanguage": "en-MY",
+        "description": "Enter a target, your current savings and a deadline to see how much to save each month. Try a different timeline or currency without signing up.",
+        "inLanguage": "en",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Purrse",
@@ -59,11 +59,11 @@
       <div class="tool-grid">
         <div>
           <img src="/assets/icon-piggy.webp" width="100" height="100" alt="" />
-          <h1>Savings goal calculator <em>in RM</em></h1>
+          <h1>Savings goal <em>calculator</em></h1>
           <p>
-            Calculate how much to save each month in Malaysian ringgit. Enter
-            your target, current savings and months remaining to make a simple
-            savings plan.
+            Enter a target, your current savings and a deadline to see how much
+            to save each month. Try a different timeline or currency without
+            signing up.
           </p>
         </div>
         <form
@@ -72,22 +72,22 @@
           autocomplete="off"
         >
           <p>
-            Try the example or enter your own amounts in RM. Figures stay in
-            this browser.
+            Try the example or enter your own amounts. Your entries stay in this
+            browser. Changing currency loads a new example.
           </p>
           <label
-            >Savings target<input
-              inputmode="decimal"
-              name="amount0"
-              value="1200"
-          /></label>
+            >Currency<select>
+              <option value="USD">USD · US Dollar</option>
+            </select></label
+          >
           <label
-            >Already saved<input inputmode="decimal" name="amount1" value="300"
+            >Savings target<input inputmode="decimal" value="1200"
           /></label>
+          <label>Already saved<input inputmode="decimal" value="300" /></label>
           <label
-            >Months left<input inputmode="numeric" name="months" value="6"
+            >Months left<input inputmode="numeric" data-months value="6"
           /></label>
-          <output aria-live="polite">RM 150.00 to save each month</output>
+          <output aria-live="polite">$150.00 to save each month</output>
           <button type="reset">Reset example</button>
           <noscript>Enable JavaScript to recalculate the example.</noscript>
         </form>
@@ -97,21 +97,25 @@
         <p>
           Subtract the amount you’ve saved for this goal from the target, then
           divide the gap by the months remaining. The calculator rounds up to
-          the nearest sen and assumes equal deposits with no interest or fees.
+          the smallest unit of your currency and assumes equal deposits with no
+          interest or fees.
         </p>
-        <h2>Saving RM 1,200 for a trip</h2>
+        <h2>Saving <bdi data-example="1200">$1,200</bdi> for a trip</h2>
         <p>
-          With RM 300 set aside, the gap is RM 900. Six monthly deposits of RM
-          150 reach the goal. Extend the timeline to nine months and the monthly
-          amount drops to RM 100. Try both amounts in your monthly budget to see
-          how they fit.
+          With <bdi data-example="300">$300</bdi> set aside, the gap is
+          <bdi data-example="900">$900</bdi>. Six monthly deposits of
+          <bdi data-example="150">$150</bdi> reach the goal. Extend the timeline
+          to nine months and the monthly amount drops to
+          <bdi data-example="100">$100</bdi>. Try both amounts in your monthly
+          budget to see how they fit.
         </p>
         <h2>What if I miss a month?</h2>
         <p>
           Update the amount already saved and the number of months left. If you
-          still have RM 900 to save with five months remaining, the new amount
-          is RM 180 a month. In Purrse you can record each contribution and see
-          your progress without moving money between accounts.
+          still have <bdi data-example="900">$900</bdi> to save with five months
+          remaining, the new amount is <bdi data-example="180">$180</bdi> a
+          month. In Purrse you can record each contribution and see your
+          progress without moving money between accounts.
         </p>
         <a class="pill" href="/">Explore Purrse for iPhone →</a>
         <h2>More free money tools</h2>

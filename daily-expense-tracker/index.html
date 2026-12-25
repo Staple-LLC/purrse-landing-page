@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en-MY">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Daily expense tracker in RM | Purrse Malaysia</title>
+    <title>Free Daily Expense Tracker &amp; Spending Calculator | Purrse</title>
     <meta
       name="description"
-      content="Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit."
+      content="Add up meals, transport, shopping and other daily expenses. Check how much you have left against a spending limit without connecting a bank account."
     />
     <link
       rel="canonical"
@@ -18,11 +18,11 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Daily expense tracker in RM | Purrse Malaysia"
+      content="Free Daily Expense Tracker &amp; Spending Calculator | Purrse"
     />
     <meta
       property="og:description"
-      content="Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit."
+      content="Add up meals, transport, shopping and other daily expenses. Check how much you have left against a spending limit without connecting a bank account."
     />
     <meta
       property="og:url"
@@ -37,10 +37,10 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Daily expense tracker in RM | Purrse Malaysia",
+        "name": "Free Daily Expense Tracker & Spending Calculator | Purrse",
         "url": "https://www.getpurrse.com/daily-expense-tracker/",
-        "description": "Track today’s spending in RM without connecting a bank. Add up meals, transport, shopping and other expenses against a daily limit.",
-        "inLanguage": "en-MY",
+        "description": "Add up meals, transport, shopping and other daily expenses. Check how much you have left against a spending limit without connecting a bank account.",
+        "inLanguage": "en",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Purrse",
@@ -64,10 +64,11 @@
             height="100"
             alt=""
           />
-          <h1>Daily expense tracker <em>in RM</em></h1>
+          <h1>Daily <em>expense tracker</em></h1>
           <p>
-            Track today’s spending in RM without connecting a bank. Add up
-            meals, transport, shopping and other expenses against a daily limit.
+            Add up meals, transport, shopping and other daily expenses. Check
+            how much you have left against a spending limit without connecting a
+            bank account.
           </p>
         </div>
         <form
@@ -76,30 +77,22 @@
           autocomplete="off"
         >
           <p>
-            Try the example or enter your own amounts in RM. Figures stay in
-            this browser.
+            Try the example or enter your own amounts. Your entries stay in this
+            browser. Changing currency loads a new example.
           </p>
           <label
-            >Daily limit<input inputmode="decimal" name="amount0" value="60"
-          /></label>
-          <label
-            >Food and drinks<input
-              inputmode="decimal"
-              name="amount1"
-              value="18.5"
-          /></label>
-          <label
-            >Transport<input inputmode="decimal" name="amount2" value="8"
-          /></label>
-          <label
-            >Shopping<input inputmode="decimal" name="amount3" value="15"
-          /></label>
-          <label
-            >Other expenses<input inputmode="decimal" name="amount4" value="0"
-          /></label>
-          <output aria-live="polite"
-            >RM 41.50 spent · RM 18.50 left today</output
+            >Currency<select>
+              <option value="USD">USD · US Dollar</option>
+            </select></label
           >
+          <label>Daily limit<input inputmode="decimal" value="60" /></label>
+          <label
+            >Food and drinks<input inputmode="decimal" value="18.5"
+          /></label>
+          <label>Transport<input inputmode="decimal" value="8" /></label>
+          <label>Shopping<input inputmode="decimal" value="15" /></label>
+          <label>Other expenses<input inputmode="decimal" value="0" /></label>
+          <output aria-live="polite">$41.50 spent · $18.50 left today</output>
           <button type="reset">Reset example</button>
           <noscript>Enable JavaScript to recalculate the example.</noscript>
         </form>
@@ -108,22 +101,31 @@
         <h2>How to track cash, card and e-wallet expenses</h2>
         <p>
           Record each purchase once in the category that describes it. For
-          example, if you top up an e-wallet by RM 50 and use RM 12 for lunch,
-          enter RM 12 under food. Counting the top-up as spending too would
-          inflate your total.
+          example, if you top up an e-wallet by
+          <bdi data-example="50">$50</bdi> and use
+          <bdi data-example="12">$12</bdi> for lunch, enter
+          <bdi data-example="12">$12</bdi> under food. Counting the top-up as
+          spending too would inflate your total.
         </p>
         <h2>What did I spend today?</h2>
         <p>
-          A RM 6 breakfast, RM 12.50 lunch, RM 8 train fare and RM 15 shopping
-          trip come to RM 41.50. With a RM 60 limit, RM 18.50 remains. Add a RM
-          20 dinner by changing food and drinks to RM 38.50. That takes you RM
-          1.50 over.
+          A <bdi data-example="6">$6</bdi> breakfast,
+          <bdi data-example="12.50">$12.50</bdi> lunch,
+          <bdi data-example="8">$8</bdi> train fare and
+          <bdi data-example="15">$15</bdi> shopping trip come to
+          <bdi data-example="41.50">$41.50</bdi>. With a
+          <bdi data-example="60">$60</bdi> limit,
+          <bdi data-example="18.50">$18.50</bdi> remains. Add a
+          <bdi data-example="20">$20</bdi> dinner by changing food and drinks to
+          <bdi data-example="38.50">$38.50</bdi>. That takes you
+          <bdi data-example="1.50">$1.50</bdi> over.
         </p>
         <h2>How do I keep a spending history?</h2>
         <p>
           This calculator is a one-day snapshot. In Purrse on iPhone, enter each
-          amount, pick a category and save it. Review spending by month in
-          Budget. On days you buy nothing, a no-spend check-in still feeds Kaya.
+          amount, pick a category and save it. Review spending by budget cycle
+          in Budget. On days you buy nothing, a no-spend check-in still feeds
+          Kaya.
         </p>
         <a class="pill" href="/">Explore Purrse for iPhone →</a>
         <h2>More free money tools</h2>

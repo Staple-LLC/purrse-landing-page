@@ -45,7 +45,8 @@
   justify-content: space-between;
   font-weight: 600;
 }
-.tool-page input {
+.tool-page input,
+.tool-page select {
   border: 1px solid #d9cfc0;
   background: white;
   border-radius: 12px;
@@ -55,6 +56,21 @@
   min-width: 0;
   padding: 10px;
   color: var(--ink);
+}
+.tool-page select {
+  width: 67%;
+  text-align: left;
+  cursor: pointer;
+}
+.tool-grid > *,
+.tool-page label,
+.tool-page output {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tool-page form > p {
+  margin-top: 0;
+  font-size: 1rem;
 }
 .tool-page input[aria-invalid="true"] {
   border-color: #bd362a;

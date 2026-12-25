@@ -6,17 +6,16 @@
     <title>Privacy Policy | Purrse</title>
     <meta
       name="description"
-      content="How Purrse handles your account, financial records, reminders and pet progress, and how to manage your information."
+      content="How Purrse handles financial records, reminders and website calculators. See what stays on your device, how to delete your account and how to contact us."
     />
     <link rel="canonical" href="https://www.getpurrse.com/privacy/" />
     <meta property="og:site_name" content="Purrse" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="en_MY" />
     <meta property="og:url" content="https://www.getpurrse.com/privacy/" />
     <meta property="og:title" content="Privacy Policy | Purrse" />
     <meta
       property="og:description"
-      content="How Purrse handles your account, financial records, reminders and pet progress, and how to manage your information."
+      content="How Purrse handles financial records, reminders and website calculators. See what stays on your device, how to delete your account and how to contact us."
     />
     <meta property="og:image" content="https://www.getpurrse.com/assets/purrse-share.png" />
     <meta property="og:image:type" content="image/png" />
@@ -38,10 +37,10 @@
         <div>
           <h1>Privacy <em>Policy</em></h1>
           <p>
-            Last updated <time datetime="2026-12-21">21 December 2026</time>
+            Last updated <time datetime="2026-12-25">25 December 2026</time>
           </p>
         </div>
-        <img src="/assets/teach-point.webp" alt="" />
+        <img src="/assets/poses/teach-point.webp" alt="" />
       </div>
       <p>
         Staple Software Solutions operates Purrse. This policy explains how we
@@ -49,6 +48,11 @@
         this website. You enter financial records yourself. Purrse does not
         connect to your bank or move your money.
       </p>
+      <nav class="policy-links" aria-label="Privacy shortcuts">
+        <a href="#website">Website calculators</a>
+        <a href="#deletion">Delete an account</a>
+        <a href="#contact">Your rights and requests</a>
+      </nav>
 
       <section>
         <h2>What we collect and why</h2>
@@ -56,15 +60,17 @@
           <strong>Account and preferences.</strong> We use your email and
           account ID to sign you in and keep your records separate from other
           accounts. Supabase Auth handles your email and password for
-          registration and sign-in. Your display name, time zone, currency,
-          onboarding answers and preferred tone help us personalise the app and
-          schedule reminders.
+          registration and sign-in. We use your display name and setup
+          answers to personalise Purrse. We save your currency, budget
+          schedule and home time zone to calculate totals, track daily
+          check-ins and schedule reminders.
         </p>
         <p>
           <strong>Money records.</strong> We store income, spending amounts,
-          dates, categories, optional notes, budgets, savings goals and
-          contributions under your account. We use them to calculate balances,
-          show spending patterns and track progress. Please keep bank passwords,
+          dates, categories, optional notes, budgets, savings goals,
+          contributions and investments under your account. We use them to
+          calculate balances, show spending patterns and track progress.
+          Please keep bank passwords,
           card numbers and other sensitive details out of notes.
         </p>
         <p>
@@ -73,10 +79,28 @@
           progress and restore your cat’s home when you return.
         </p>
         <p>
+          <strong>Support.</strong> When you email us, we use your email
+          address and the details you send to respond and resolve the issue.
+        </p>
+        <p>
           <strong>Technical information.</strong> Our servers use account
           identifiers and request counts to limit misuse. Website and app
           hosting providers may process IP addresses, request times and device
           or browser information to deliver the service and investigate errors.
+        </p>
+      </section>
+
+      <section id="website">
+        <h2>Website calculators and examples</h2>
+        <p>
+          The website uses your browser’s language and region on your device
+          to suggest a currency for examples. If you choose a currency, the
+          website saves only its code in this tab’s session storage until
+          you close the tab. This does not change your Purrse account.
+        </p>
+        <p>
+          The calculators run in your browser. The website does not save the
+          amounts you enter or send them to our servers.
         </p>
       </section>
 
@@ -108,17 +132,44 @@
         <p>
           Our handling of information received from Google APIs follows the
           <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-          including its Limited Use requirements. You can revoke Purrse's
+          including its Limited Use requirements. You can revoke Purrse’s
           access through your Google or Apple account settings. To remove
           your Purrse records, use account deletion in the app.
         </p>
       </section>
 
       <section>
-        <h2>Reminders and your device</h2>
+        <h2>On your device</h2>
         <p>
-          If you enable daily reminders, we store a push notification token and
-          device platform with your account. Expo routes reminders through Apple
+          Purrse uses your device settings to format dates and numbers and,
+          where supported, to set the initial currency and time zone saved
+          with your account. The app saves your language choice on this device.
+          Some lessons use your
+          income or recent food spending to show examples based on your
+          own budget. Purrse calculates these examples on your device using
+          records already available in the app.
+        </p>
+        <p>
+          Purrse keeps your session, settings and recent account data on your
+          device. It skips cached records older than seven days when restoring
+          Home. The app can also keep an entry on your device to retry a save
+          if it cannot confirm that the entry reached the server.
+        </p>
+        <p>
+          On iPhone, the app shares your current budget period, totals, display
+          settings and cat’s name with its widget on the same device. Anyone
+          who can see the widget may see financial information. Remove it from
+          your Home Screen to hide those figures. Signing out clears the Home
+          cache and widget summary.
+        </p>
+      </section>
+
+      <section>
+        <h2>Optional reminders</h2>
+        <p>
+          For phones registered for reminders, we store a push notification token,
+          device platform and app language with your account so each phone can
+          receive reminders in its own language. Expo routes reminders through Apple
           Push Notification service or Google Firebase Cloud Messaging. These
           services process the delivery token and message, which may include
           your cat’s name or streak.
@@ -128,34 +179,30 @@
           change notification permissions in your device settings. Notifications
           may appear on your lock screen.
         </p>
-        <p>
-          We keep your session, settings and a copy of recent home screen data
-          on your device. The app skips cached records older than seven days
-          when restoring that screen. Signing out clears the home screen cache
-          and widget summary.
-        </p>
-        <p>
-          On iPhone, the app shares your monthly totals and cat’s name with its
-          widget on your device. Anyone who can see the widget may see financial
-          information. Remove it from your Home Screen to hide those figures.
-        </p>
       </section>
 
       <section>
         <h2>Who receives your information</h2>
         <p>
-          We use Supabase for sign-in, Resend for authentication emails, hosting providers to store and deliver
-          your records, and Expo, Apple and Google for notification delivery. We
+          Supabase handles authentication. Resend delivers email confirmation
+          and password reset codes. Our hosting providers store and deliver
+          your records. Expo, Apple and Google help deliver notifications. We
           require service providers handling personal information to protect it
           to the same standard described in this policy. We may also disclose
           information when required by law.
         </p>
         <p>
           We use Sentry in builds with crash reporting enabled to diagnose
-          crashes, server errors and timeouts. Reports can include stack traces,
-          device and operating system details, app version, session identifiers
-          and error codes. Sentry processes these reports under the retention
+          crashes, sign-in failures, server errors and timeouts. Reports can
+          include stack traces, device and operating system details, app
+          version, session identifiers, sign-in method and error codes.
+          Sentry processes these reports under the retention
           settings for our project. We use these diagnostics to improve reliability.
+        </p>
+        <p>
+          Providers may process information in countries other than the one
+          where you live. You can <a href="#contact">contact us</a> to ask
+          where your information is processed and how it is protected.
         </p>
         <p>
           Purrse has no advertising. We do not use your financial records for
@@ -163,7 +210,36 @@
         </p>
       </section>
 
-      <section>
+      <section id="analytics">
+        <h2>Optional app analytics</h2>
+        <p>
+          Usage analytics starts off. If you turn it on, Purrse sends PostHog
+          in the United States a random identifier, event times, the build
+          environment and actions such as opening the app, using a sign-in
+          method, completing setup, recording an expense, adding to savings,
+          feeding your cat or decorating a room. This helps us understand
+          which features people use and whether they return. We also use this
+          identifier to test welcome button wording and measure which version
+          people see and tap. For supported campaign links opened while sharing
+          is enabled, we send predefined campaign and channel labels for the
+          current app run. We never send the full link to PostHog.
+        </p>
+        <p>
+          These events exclude account IDs, emails, amounts, names, notes,
+          passwords and verification codes. We do not record your screen.
+          PostHog receives network information such as your IP address when
+          your device connects. We request that it skip location enrichment.
+        </p>
+        <p>
+          You can switch this off under Usage analytics on the welcome screen
+          or in Profile under App. Turning it off or signing out stops new
+          events and clears the identifier on this device. Previously sent
+          events follow our PostHog retention settings. Contact us with any
+          questions or deletion requests.
+        </p>
+      </section>
+
+      <section id="deletion">
         <h2>Retention and deletion</h2>
         <p>
           We keep account records while your account exists so you can return to
@@ -175,8 +251,10 @@
           To permanently delete your account, tap your cat’s avatar on Home to
           open
           <strong>Profile</strong>. Choose <strong>Delete account</strong>, then
-          <strong>Delete permanently</strong>. This removes your sign-in, money
-          records, pet progress and rewards. This action cannot be undone.
+          <strong>Delete permanently</strong>. If your account is linked to
+          Apple, you may need to confirm with Apple so we can revoke access.
+          Deletion removes your sign-in, money records, pet progress and
+          rewards. This action cannot be undone.
         </p>
         <p>
           When we delete an account, we remove the sign-in account and
@@ -185,25 +263,28 @@
           backups expire. Technical logs may remain until they rotate out under
           the hosting provider’s retention settings.
         </p>
-        <p>
-          To request access, corrections, deletion of your account and
-          associated records, or withdrawal of consent, use the contact details
-          below. We may need to verify that you own the account before acting on
-          a request. Please do not send your password or financial records.
-        </p>
       </section>
 
       <section id="contact">
-        <h2>Privacy questions and requests</h2>
+        <h2>Your rights and requests</h2>
+        <p>
+          You can ask for a copy of your information or ask us to correct or delete it.
+          Where we rely on your consent, you can withdraw it. Depending on
+          where you live, you may also have the right to obtain a portable
+          copy of your information, object to or restrict how we use it,
+          or complain to your local data protection authority.
+        </p>
         <p>
           Email Staple Software Solutions at
-          <a href="mailto:joel@getpurrse.com">joel@getpurrse.com</a>. For
-          account requests, write from the email address you use for Purrse and
-          tell us what you would like us to do.
+          <a href="mailto:joel@getpurrse.com">joel@getpurrse.com</a>,
+          including if you cannot delete your account in the app. Tell us
+          what you need and, if possible, write from the address you use
+          for Purrse. We may need to verify that you own the account.
+          Please leave out passwords, verification codes and financial records.
         </p>
         <p>
           We will post changes to this policy here and update the date at the
-          top of the page. If we introduce analytics, advertising or new uses of
+          top of the page. If we introduce advertising or new uses of
           your information, we will update this policy and ask for permission
           where required before those changes take effect.
         </p>

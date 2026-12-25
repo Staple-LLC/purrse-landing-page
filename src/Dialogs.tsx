@@ -82,44 +82,13 @@ function Invitation() {
 const slides = [
   ["home", "Home and daily quests"],
   ["log", "Add an expense"],
-  ["budget", "Monthly budget by category"],
+  ["budget", "Category spending and budget limits"],
   ["save", "Savings goals"],
   ["rewards", "Daily streak rewards"],
   ["room", "Kaya’s room by day and night"],
   ["learn", "Two-minute money lessons"],
+  ["cycle", "Choose a budget cycle that fits your payday"],
 ];
-// The original store artwork includes the old name in two captions.
-// Keep their replacements aligned with the 1320 × 2868 source at any display size.
-function AppScreenshot({ name, alt }: { name: string; alt: string }) {
-  return (
-    <svg viewBox="0 0 1320 2868" role="img" aria-label={alt}>
-      <image
-        href={"/assets/poses/tour-" + name + ".webp"}
-        width="1320"
-        height="2868"
-      />
-      {name === "home" && (
-        <g fill="#5d617b">
-          <rect x="460" y="2229" width="230" height="91" fill="white" />
-          <text x="468" y="2264" fontSize="34" fontWeight="600">
-            Feed Kaya
-          </text>
-          <text x="468" y="2307" fontSize="30" fontWeight="400">
-            Kaya is full
-          </text>
-        </g>
-      )}
-      {name === "learn" && (
-        <>
-          <rect x="92" y="619" width="1010" height="70" fill="#fcf5ea" />
-          <text x="96" y="669" fill="#5d617b" fontSize="50" fontWeight="600">
-            Short lessons with Kaya as your teacher.
-          </text>
-        </>
-      )}
-    </svg>
-  );
-}
 
 function Tour({ start }: { start: number }) {
   const [index, setIndex] = useState(start);
@@ -145,7 +114,13 @@ function Tour({ start }: { start: number }) {
           if (Math.abs(delta) > 45) move(delta > 0 ? -1 : 1);
         }}
       >
-        <AppScreenshot name={name} alt={description} />
+        <img
+          key={name}
+          width="1206"
+          height="2622"
+          src={"/assets/global/" + name + ".webp"}
+          alt={description}
+        />
       </div>
       <div className="controls">
         <button aria-label="Previous screenshot" onClick={() => move(-1)}>
@@ -191,14 +166,14 @@ export default function Dialogs({
         <video
           aria-label="Purrse launch video"
           aria-describedby="film-description"
-          src="/assets/video/purrse-launch.mp4"
+          src="/assets/video/purrse-launch-global.mp4"
           poster="/assets/video/kaya.jpg"
           controls
           playsInline
           autoPlay
         />
         <p id="film-description" className="visually-hidden">
-          Music and sound effects. Kaya jumps as a user logs RM 12.50 for food,
+          Music and sound effects. Kaya jumps as a user logs $12.50 for food,
           earns coins and buys a cat tree. Explore five maps, watch savings grow
           and earn badges. Purrse. Make money a habit.
         </p>

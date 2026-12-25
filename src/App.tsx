@@ -1,6 +1,14 @@
-import { useState } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { Header, Hero, Brand, Arrow, BetaButton } from "./Hero.tsx";
 import Dialogs, { contact, type Panel } from "./Dialogs.tsx";
+
+import {
+  browserRegion,
+  chooseRegion,
+  currencies,
+  makeMoney,
+  rememberCurrency,
+} from "./money.ts";
 
 function ProgressBar({ amount, goal }: { amount: number; goal: number }) {
   return (
@@ -14,7 +22,19 @@ function Features() {
   const [logged, setLogged] = useState(false);
   const [limit, setLimit] = useState(400);
   const [saved, setSaved] = useState(750);
-  const spent = logged ? 212.5 : 200;
+  // The server and first browser render share one example. Personalise after hydration.
+  const [region, setRegion] = useState(() => chooseRegion("en-US"));
+  useEffect(() => {
+    function sync() {
+      setRegion(browserRegion());
+    }
+    sync();
+    window.addEventListener("pageshow", sync);
+    return () => window.removeEventListener("pageshow", sync);
+  }, []);
+  const money = useMemo(() => makeMoney(region), [region]);
+  const price = (value: number) => money.format(money.sample(value), true);
+  const spent = money.sample(200) + (logged ? money.sample(12.5) : 0);
 
   return (
     <section className="features wrap" id="features">
@@ -22,13 +42,30 @@ function Features() {
         Small habits. <em>Big rewards.</em>
       </h2>
       <p>Try logging a sample lunch and see what’s left in your food budget.</p>
+      <label className="demo-currency">
+        Example currency
+        <select
+          value={money.code}
+          onChange={(e) => {
+            const code = e.target.value;
+            rememberCurrency(code);
+            setRegion({ ...region, code });
+          }}
+        >
+          {currencies.map((c) => (
+            <option key={c.code} value={c.code}>
+              {c.code} · {c.name}
+            </option>
+          ))}
+        </select>
+      </label>
       <div className="examples">
         <article className="expense">
           <img src="/assets/icon-receipt.webp" alt="" loading="lazy" />
           <h3>Log an expense</h3>
           <p>
-            Enter the amount and pick a category. Even your afternoon kopi
-            counts.
+            Enter the amount and pick a category. Your first entry of the day
+            feeds Kaya.
           </p>
           <div className="sample">
             <div className="sample-row">
@@ -56,7 +93,9 @@ function Features() {
                   Lunch
                 </>
               )}{" "}
-              <strong>RM 12.50</strong>
+              <strong>
+                <bdi>{money.format(money.sample(12.5))}</bdi>
+              </strong>
             </div>
             <button className="demo-button" onClick={() => setLogged(!logged)}>
               {logged ? "Undo lunch" : "Log lunch"}
@@ -66,10 +105,10 @@ function Features() {
         </article>
         <article className="budget">
           <img src="/assets/icon-pie.webp" alt="" loading="lazy" />
-          <h3>Plan your month</h3>
+          <h3>Plan your budget</h3>
           <p>
-            Set a monthly limit for each category. See how much you can still
-            spend in RM.
+            Choose a weekly or monthly limit for each category and see what’s
+            left as you spend.
           </p>
           <div className="sample">
             <div className="sample-row">
@@ -81,15 +120,17 @@ function Features() {
               >
                 {[300, 400, 500].map((value) => (
                   <option key={value} value={value}>
-                    RM {value}
+                    {price(value)}
                   </option>
                 ))}
               </select>
             </div>
-            <ProgressBar amount={spent} goal={limit} />
+            <ProgressBar amount={spent} goal={money.sample(limit)} />
             <div className="sample-note" role="status">
-              <strong>RM {(limit - spent).toFixed(2)}</strong> left{" "}
-              {logged ? "after lunch" : "this month"}
+              <strong>
+                <bdi>{money.format(money.sample(limit) - spent)}</bdi>
+              </strong>{" "}
+              left {logged ? "after lunch" : "this month"}
             </div>
           </div>
         </article>
@@ -111,7 +152,10 @@ function Features() {
                   <strong>Goal reached!</strong>
                 ) : (
                   <>
-                    <strong>RM {saved}</strong> / 1,000
+                    <strong>
+                      <bdi>{price(saved)}</bdi>
+                    </strong>{" "}
+                    / <bdi>{price(1000)}</bdi>
                   </>
                 )}
               </div>
@@ -119,11 +163,11 @@ function Features() {
                 aria-label={
                   saved === 1000
                     ? "Reset Japan trip savings"
-                    : "Add RM 50 to Japan trip savings"
+                    : "Add " + price(50) + " to Japan trip savings"
                 }
                 onClick={() => setSaved(saved === 1000 ? 750 : saved + 50)}
               >
-                {saved === 1000 ? "Reset" : "+ RM 50"}
+                {saved === 1000 ? "Reset" : "+ " + price(50)}
               </button>
             </div>
           </div>
@@ -189,11 +233,17 @@ function MeetKaya({ lesson }: { lesson: () => void }) {
 const faqs = [
   [
     "What is Purrse?",
-    "Purrse is an iPhone budgeting app and expense tracker for people in Malaysia. Plan a monthly budget, record daily purchases, and track savings goals with Kaya, your virtual cat.",
+    "Purrse is a budgeting app for iPhone. Track daily expenses and savings goals while you care for Kaya, your virtual cat. Choose English, Bahasa Melayu or Simplified Chinese on the welcome screen or in Profile.",
   ],
   [
-    "Can I track spending in Malaysian ringgit?",
-    "Yes. Purrse supports Malaysian ringgit (RM). Tap the plus button, enter the amount, choose a category, then review and save your expense.",
+    "Which currencies does Purrse support?",
+    "Choose one of " +
+      currencies.length +
+      " currencies for your account, including US dollars, euros, British pounds, Japanese yen and Malaysian ringgit. You can change it before you record money. After that, the currency is locked. Purrse doesn’t convert balances.",
+  ],
+  [
+    "Can I budget from payday to payday?",
+    "Yes. Plan weekly, every two weeks, twice a month or monthly. If you get paid on the 25th, for example, you can start each monthly budget on the 25th.",
   ],
   [
     "Do I need to connect my bank account?",
@@ -252,10 +302,10 @@ export default function App() {
         <MeetKaya lesson={() => setPanel("lesson")} />
         <section id="tools" className="wrap money-tools">
           <h2>
-            Free money tools <em>in RM</em>
+            Free <em>money tools.</em>
           </h2>
           <p>
-            Plan your month, check today’s spending or work out how much to
+            Plan your budget, check today’s spending or work out how much to
             save. No sign-up needed.
           </p>
           <nav aria-label="Money tools">

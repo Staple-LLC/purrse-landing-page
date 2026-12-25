@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en-MY">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Monthly budget planner in RM | Purrse Malaysia</title>
+    <title>Free Monthly Budget Planner &amp; Calculator | Purrse</title>
     <meta
       name="description"
-      content="Plan a monthly budget in Malaysian ringgit. Compare take-home pay with rent, food, travel, bills and savings to see how much you have left."
+      content="Compare take-home pay with rent, bills, groceries and savings. See how much you have left each month in your currency. No sign-up needed."
     />
     <link
       rel="canonical"
@@ -18,11 +18,11 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Monthly budget planner in RM | Purrse Malaysia"
+      content="Free Monthly Budget Planner &amp; Calculator | Purrse"
     />
     <meta
       property="og:description"
-      content="Plan a monthly budget in Malaysian ringgit. Compare take-home pay with rent, food, travel, bills and savings to see how much you have left."
+      content="Compare take-home pay with rent, bills, groceries and savings. See how much you have left each month in your currency. No sign-up needed."
     />
     <meta
       property="og:url"
@@ -37,10 +37,10 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Monthly budget planner in RM | Purrse Malaysia",
+        "name": "Free Monthly Budget Planner & Calculator | Purrse",
         "url": "https://www.getpurrse.com/monthly-budget-planner/",
-        "description": "Plan a monthly budget in Malaysian ringgit. Compare take-home pay with rent, food, travel, bills and savings to see how much you have left.",
-        "inLanguage": "en-MY",
+        "description": "Compare take-home pay with rent, bills, groceries and savings. See how much you have left each month in your currency. No sign-up needed.",
+        "inLanguage": "en",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Purrse",
@@ -59,11 +59,11 @@
       <div class="tool-grid">
         <div>
           <img src="/assets/icon-pie.webp" width="100" height="100" alt="" />
-          <h1>Monthly budget planner <em>in RM</em></h1>
+          <h1>Monthly <em>budget planner</em></h1>
           <p>
-            Plan a monthly budget in Malaysian ringgit. Compare take-home pay
-            with rent, food, travel, bills and savings to see how much you have
-            left.
+            Compare take-home pay with rent, bills, groceries and savings. See
+            how much you have left each month in your currency. No sign-up
+            needed.
           </p>
         </div>
         <form
@@ -72,57 +72,50 @@
           autocomplete="off"
         >
           <p>
-            Try the example or enter your own amounts in RM. Figures stay in
-            this browser.
+            Try the example or enter your own amounts. Your entries stay in this
+            browser. Changing currency loads a new example.
           </p>
           <label
-            >Take-home pay<input
-              inputmode="decimal"
-              name="amount0"
-              value="3500"
+            >Currency<select>
+              <option value="USD">USD · US Dollar</option>
+            </select></label
+          >
+          <label>Take-home pay<input inputmode="decimal" value="3500" /></label>
+          <label
+            >Rent and bills<input inputmode="decimal" value="1350"
           /></label>
           <label
-            >Rent and bills<input
-              inputmode="decimal"
-              name="amount1"
-              value="1350"
+            >Food and groceries<input inputmode="decimal" value="650"
           /></label>
-          <label
-            >Food and groceries<input
-              inputmode="decimal"
-              name="amount2"
-              value="650"
-          /></label>
-          <label
-            >Transport<input inputmode="decimal" name="amount3" value="300"
-          /></label>
-          <label
-            >Other spending<input
-              inputmode="decimal"
-              name="amount4"
-              value="350"
-          /></label>
-          <label
-            >Savings<input inputmode="decimal" name="amount5" value="400"
-          /></label>
-          <output aria-live="polite">RM 450.00 left this month</output>
+          <label>Transport<input inputmode="decimal" value="300" /></label>
+          <label>Other spending<input inputmode="decimal" value="350" /></label>
+          <label>Savings<input inputmode="decimal" value="400" /></label>
+          <output aria-live="polite">$450.00 left this month</output>
           <button type="reset">Reset example</button>
           <noscript>Enable JavaScript to recalculate the example.</noscript>
         </form>
       </div>
       <article>
-        <h2>How to make a monthly budget in RM</h2>
+        <h2>How to make a monthly budget</h2>
         <p>
           Start with the pay that reaches your account. Enter regular
           commitments first, including rent, utilities and phone bills. Use last
           month’s receipts to estimate food and transport. Include planned
           savings once, then check the amount left for unexpected costs.
         </p>
-        <h2>A worked example for RM 3,500 take-home pay</h2>
+        <h2>
+          A worked example for <bdi data-example="3500">$3,500</bdi> take-home
+          pay
+        </h2>
         <p>
-          In the example above, monthly expenses total RM 2,650. Putting aside
-          RM 400 leaves RM 450. If a car repair costs RM 600, change other
-          spending from RM 350 to RM 950. You’ll see a shortfall of RM 150.
+          In the example above, monthly expenses total
+          <bdi data-example="2650">$2,650</bdi>. Putting aside
+          <bdi data-example="400">$400</bdi> leaves
+          <bdi data-example="450">$450</bdi>. If a car repair costs
+          <bdi data-example="600">$600</bdi>, change other spending from
+          <bdi data-example="350">$350</bdi> to
+          <bdi data-example="950">$950</bdi>. You’ll see a shortfall of
+          <bdi data-example="150">$150</bdi>.
         </p>
         <h2>What if my income changes each month?</h2>
         <p>
