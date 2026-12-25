@@ -166,8 +166,8 @@ export default function Dialogs({
         <video
           aria-label="Purrse launch video"
           aria-describedby="film-description"
-          src="/assets/video/purrse-launch-global.mp4"
-          poster="/assets/video/kaya.jpg"
+          src="/assets/video/purrse-launch-global.mp4?v=3"
+          poster="/assets/video/kaya.jpg?v=3"
           controls
           playsInline
           autoPlay
